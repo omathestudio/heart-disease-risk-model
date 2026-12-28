@@ -65,8 +65,6 @@ An odds ratio of 2 doubles the odds of heart disease. Below 1 lowers them.
 - **Income and education are protective**, reflecting the well-known socioeconomic gradient in heart disease.
 - **Heavy drinking appears protective (0.69), but it isn't.** People diagnosed with heart disease are often told to stop drinking, so they're missing from the heavy-drinker group (the "sick quitter" effect). This is reverse causation, not a benefit of alcohol.
 
-<!-- Oma: add 1-2 sentences of your own physiology commentary here, e.g. anything that surprised you or links to your degree. -->
-
 **Adjusted vs unadjusted.** In the [pipeline](https://github.com/omathestudio/heart-health-pipeline), people with diabetes had a heart disease rate of 19.3% vs 5.0% without, a gap of nearly 4 times. Adjusted for everything else, the odds ratio is 1.72. Much of the simple gap came from age: people with diabetes are older on average. The same happens with "cholesterol never checked". These people had half the average rate (4.5%), but adjusted for age that difference disappears (1.05), because they're mostly younger.
 
 ### 2. The simple model was as good as the complex one
@@ -274,5 +272,6 @@ Python · pandas · scikit-learn · matplotlib · Streamlit · SQLite · Git
 ## About
 
 Built by **Nneoma (Oma)**: BSc Medical Physiology graduate, starting an MSc in Computing in January 2027, with a focus on data and AI in health.
+Built with AI assistance, including for the code. I am working through each part to understand it and rewrite sections myself.
 
 **Data source:** Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data, 2025. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention.
